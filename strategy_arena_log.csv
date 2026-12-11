@@ -22079,3 +22079,83 @@ date,symbol,asset_type,strategy,position,close
 2026-12-09,SMGR,stock_id,Stoch-BB (engine),0.0,1540.0
 2026-12-08,SMGR,stock_id,Composite (engine),1.0,1585.0
 2026-12-09,SMGR,stock_id,Composite (engine),1.0,1540.0
+2026-12-10,BBCA,stock_id,Buy & Hold (benchmark),1.0,6025.0
+2026-12-11,BBCA,stock_id,Buy & Hold (benchmark),1.0,5975.0
+2026-12-10,BBCA,stock_id,MA Crossover (10/30),1.0,6025.0
+2026-12-11,BBCA,stock_id,MA Crossover (10/30),1.0,5975.0
+2026-12-10,BBCA,stock_id,RSI Mean Reversion,0.0,6025.0
+2026-12-11,BBCA,stock_id,RSI Mean Reversion,0.0,5975.0
+2026-12-10,BBCA,stock_id,MACD Trend,1.0,6025.0
+2026-12-11,BBCA,stock_id,MACD Trend,1.0,5975.0
+2026-12-10,BBCA,stock_id,Bollinger Breakout,1.0,6025.0
+2026-12-11,BBCA,stock_id,Bollinger Breakout,1.0,5975.0
+2026-12-10,BBCA,stock_id,Momentum ROC (20),1.0,6025.0
+2026-12-11,BBCA,stock_id,Momentum ROC (20),1.0,5975.0
+2026-12-10,BBCA,stock_id,Stoch-BB (engine),0.0,6025.0
+2026-12-11,BBCA,stock_id,Stoch-BB (engine),0.0,5975.0
+2026-12-10,BBCA,stock_id,Composite (engine),0.0,6025.0
+2026-12-11,BBCA,stock_id,Composite (engine),0.0,5975.0
+2026-12-10,TLKM,stock_id,Buy & Hold (benchmark),1.0,2110.0
+2026-12-11,TLKM,stock_id,Buy & Hold (benchmark),1.0,2080.0
+2026-12-10,TLKM,stock_id,MA Crossover (10/30),1.0,2110.0
+2026-12-11,TLKM,stock_id,MA Crossover (10/30),1.0,2080.0
+2026-12-10,TLKM,stock_id,RSI Mean Reversion,0.0,2110.0
+2026-12-11,TLKM,stock_id,RSI Mean Reversion,0.0,2080.0
+2026-12-10,TLKM,stock_id,MACD Trend,1.0,2110.0
+2026-12-11,TLKM,stock_id,MACD Trend,1.0,2080.0
+2026-12-10,TLKM,stock_id,Bollinger Breakout,0.0,2110.0
+2026-12-11,TLKM,stock_id,Bollinger Breakout,0.0,2080.0
+2026-12-10,TLKM,stock_id,Momentum ROC (20),0.0,2110.0
+2026-12-11,TLKM,stock_id,Momentum ROC (20),0.0,2080.0
+2026-12-10,TLKM,stock_id,Stoch-BB (engine),0.0,2110.0
+2026-12-11,TLKM,stock_id,Stoch-BB (engine),0.0,2080.0
+2026-12-10,TLKM,stock_id,Composite (engine),1.0,2110.0
+2026-12-11,TLKM,stock_id,Composite (engine),1.0,2080.0
+2026-12-10,UNVR,stock_id,Buy & Hold (benchmark),1.0,1605.0
+2026-12-11,UNVR,stock_id,Buy & Hold (benchmark),1.0,1585.0
+2026-12-10,UNVR,stock_id,MA Crossover (10/30),1.0,1605.0
+2026-12-11,UNVR,stock_id,MA Crossover (10/30),1.0,1585.0
+2026-12-10,UNVR,stock_id,RSI Mean Reversion,0.0,1605.0
+2026-12-11,UNVR,stock_id,RSI Mean Reversion,0.0,1585.0
+2026-12-10,UNVR,stock_id,MACD Trend,0.0,1605.0
+2026-12-11,UNVR,stock_id,MACD Trend,0.0,1585.0
+2026-12-10,UNVR,stock_id,Bollinger Breakout,0.0,1605.0
+2026-12-11,UNVR,stock_id,Bollinger Breakout,0.0,1585.0
+2026-12-10,UNVR,stock_id,Momentum ROC (20),1.0,1605.0
+2026-12-11,UNVR,stock_id,Momentum ROC (20),1.0,1585.0
+2026-12-10,UNVR,stock_id,Stoch-BB (engine),1.0,1605.0
+2026-12-11,UNVR,stock_id,Stoch-BB (engine),1.0,1585.0
+2026-12-10,UNVR,stock_id,Composite (engine),1.0,1605.0
+2026-12-11,UNVR,stock_id,Composite (engine),1.0,1585.0
+2026-12-10,ANTM,stock_id,Buy & Hold (benchmark),1.0,2740.0
+2026-12-11,ANTM,stock_id,Buy & Hold (benchmark),1.0,2710.0
+2026-12-10,ANTM,stock_id,MA Crossover (10/30),1.0,2740.0
+2026-12-11,ANTM,stock_id,MA Crossover (10/30),1.0,2710.0
+2026-12-10,ANTM,stock_id,RSI Mean Reversion,0.0,2740.0
+2026-12-11,ANTM,stock_id,RSI Mean Reversion,0.0,2710.0
+2026-12-10,ANTM,stock_id,MACD Trend,1.0,2740.0
+2026-12-11,ANTM,stock_id,MACD Trend,1.0,2710.0
+2026-12-10,ANTM,stock_id,Bollinger Breakout,0.0,2740.0
+2026-12-11,ANTM,stock_id,Bollinger Breakout,0.0,2710.0
+2026-12-10,ANTM,stock_id,Momentum ROC (20),0.0,2740.0
+2026-12-11,ANTM,stock_id,Momentum ROC (20),0.0,2710.0
+2026-12-10,ANTM,stock_id,Stoch-BB (engine),0.0,2740.0
+2026-12-11,ANTM,stock_id,Stoch-BB (engine),0.0,2710.0
+2026-12-10,ANTM,stock_id,Composite (engine),0.0,2740.0
+2026-12-11,ANTM,stock_id,Composite (engine),0.0,2710.0
+2026-12-10,SMGR,stock_id,Buy & Hold (benchmark),1.0,1540.0
+2026-12-11,SMGR,stock_id,Buy & Hold (benchmark),1.0,1505.0
+2026-12-10,SMGR,stock_id,MA Crossover (10/30),1.0,1540.0
+2026-12-11,SMGR,stock_id,MA Crossover (10/30),1.0,1505.0
+2026-12-10,SMGR,stock_id,RSI Mean Reversion,0.0,1540.0
+2026-12-11,SMGR,stock_id,RSI Mean Reversion,0.0,1505.0
+2026-12-10,SMGR,stock_id,MACD Trend,0.0,1540.0
+2026-12-11,SMGR,stock_id,MACD Trend,0.0,1505.0
+2026-12-10,SMGR,stock_id,Bollinger Breakout,0.0,1540.0
+2026-12-11,SMGR,stock_id,Bollinger Breakout,0.0,1505.0
+2026-12-10,SMGR,stock_id,Momentum ROC (20),1.0,1540.0
+2026-12-11,SMGR,stock_id,Momentum ROC (20),0.0,1505.0
+2026-12-10,SMGR,stock_id,Stoch-BB (engine),0.0,1540.0
+2026-12-11,SMGR,stock_id,Stoch-BB (engine),0.0,1505.0
+2026-12-10,SMGR,stock_id,Composite (engine),1.0,1540.0
+2026-12-11,SMGR,stock_id,Composite (engine),1.0,1505.0
